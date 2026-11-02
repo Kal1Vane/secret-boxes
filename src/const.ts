@@ -1,5 +1,8 @@
 import { Server } from "./types/mainTypes"
 
+export const TITLE_MESSAGE = 'Большие секретки сегодня серверах:';
+export const SUBTITLE_MESSAGE = 'Жми на номер, чтобы перейти на нужный сервер';
+
 export const SERVERS : Server[] = [
     { "number": 70, "foundedAt": "2026-02-28" },
     { "number": 69, "foundedAt": "2026-02-27" },
@@ -44,5 +47,5 @@ export const SERVERS : Server[] = [
     { "number": 30, "foundedAt": "2026-02-02" }
   ]
 
-export const AccessServersNow = [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64]
+export const AccessServersNow = [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64]
   

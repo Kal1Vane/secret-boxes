@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from 'react';
 import './App.css';
-import { AccessServersNow, SERVERS } from './const';
+import { AccessServersNow, SERVERS, SUBTITLE_MESSAGE, TITLE_MESSAGE } from './const';
 
 import moment from 'moment';
 import { Server } from './types/mainTypes';
@@ -13,7 +13,8 @@ function App() {
  
   async function handleCopyAll() {
     if(arrayActiveBoxes){
-      const text = arrayActiveBoxes.map((s) => serverLink(s.number)).join("\n");
+      const text = `${TITLE_MESSAGE}\n\n${arrayActiveBoxes.map((s) => serverLink(s.number)).join("\n")}\n\n${SUBTITLE_MESSAGE}`;
+      
       await copyText(text);
       
     }
@@ -21,7 +22,7 @@ function App() {
   }
 
   function serverLink(serverNumber: number): string {
-    return `<link=500&500&${serverNumber}>№${serverNumber}</link>`;
+    return `<link=500&500&${serverNumber}>Сервер №${serverNumber}</link>`;
   }
 
   function initialCounting(server: Server[]) {
